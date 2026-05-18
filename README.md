@@ -270,6 +270,9 @@ WIKIJS_API_KEY=your_jwt_token_here
 WIKIJS_USERNAME=your_username
 WIKIJS_PASSWORD=your_password
 
+# Locale
+WIKIJS_DEFAULT_LOCALE=en   # Default locale for pages (e.g. en, fr, de). Default: en
+
 # Database & Logging
 WIKIJS_MCP_DB=./wikijs_mappings.db
 LOG_LEVEL=INFO
